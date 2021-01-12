@@ -1,3 +1,15 @@
+# Graph Analysis (Comparisons)
+Java and Python have many similarities. <br>
+Both languages have strong cross-platform support and extensive standard libraries. <br>They both treat (nearly) everything as objects. <br>Both languages compile to bytecode, but Python is (usually) compiled at runtime.<br>
+In this project we compared algorithms running time between Python, Java and NetworkX.<br>
+We measured time with `Analysis.py` class we created for loading 6 different graphs and running the following methods in each one of the graphs:
+* `load()`
+* `shortest_path()`
+* `connected_component()`
+* `connected_components()`
+
+We measured the time for java algorithms by implementing a new method to `DWGraph_Algo.java` (this file is included in data folder).<br>
+And here are our results:
 
 <p>&nbsp;</p>
   <img width="700" height="370" src="https://linkpicture.com/q/chary.png">
