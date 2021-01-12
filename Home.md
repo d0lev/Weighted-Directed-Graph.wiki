@@ -1,6 +1,7 @@
-<a href="https://mega.nz/file/PtJynTDB#cED6e19fdoCs6-X_EKndojck8tKHCnZTnuJZTUfw-E0
-"><img src="https://mega.nz/file/PtJynTDB#cED6e19fdoCs6-X_EKndojck8tKHCnZTnuJZTUfw-E0
-" alt="image-20210111170633382" border="0"></a><p>&nbsp;</p>
+
+<p>&nbsp;</p>
+  <img width="700" height="370" src="https://linkpicture.com/q/chary.png">
+<p>&nbsp;</p>
 
 
 <figure><table>
