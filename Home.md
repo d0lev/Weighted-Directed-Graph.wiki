@@ -1,5 +1,5 @@
 
-<img style="-webkit-user-select: none;margin: auto;cursor: zoom-in;" src="https://i.ibb.co/Sv06D4G/chart-2.png" width="372" height="229">
+<img style="-webkit-user-select: none;margin: auto;cursor: zoom-in;" src="https://i.ibb.co/Sv06D4G/chart-2.png" width="700" height="400">
 <figure><table>
 <thead>
 <tr><th style='text-align:center;' >Graph</th><th style='text-align:center;' >Method</th><th style='text-align:center;' >Python</th><th style='text-align:center;' >Java</th><th style='text-align:center;' >networkX</th></tr></thead>
