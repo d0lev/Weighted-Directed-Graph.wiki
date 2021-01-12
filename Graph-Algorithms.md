@@ -17,16 +17,17 @@
 
 ## Methods: 
 
-get_graph
+| Method | Details | 
+| ------ | ------- | 
+| `get_graph()` | return: the underlying graph of which this class works. |
+| `save_to_json()` | A method that performs graph object serialization. it encode it to a JSON file, and save it in the given path.| 
+| `load_from_json()` | Loads a graph from a json file. decode it from a JSON file, by loading it from the given path.| 
+| `shortest_path()` | return: a tuple contains the distance (float) between source to destination and a list of the shortest path from node source to node destination using Dijkstra's Algorithm| 
+| `connected_component()` | Finds the Strongly Connected Component(SCC) that node key is a part of. this method is using the `connected_components()` to get and return the specific SCC. |
+| `connected_components()` | Finds all the Strongly Connected Component(SCC) in the graph. this method is using `kosaraju()` - more details check its docs.|
+| `plot_graph()` | Plots the graph.<br> If the nodes have a position, the nodes will be placed there. otherwise, they will be placed in a random but elegant manner.<br> This method is using `matplotlib.pyplot` which is a state-based interface to matplotlib. it provides a MATLAB-like way of plotting.<br>pyplot is mainly intended for interactive plots and simple cases of programmatic plot generation. |
 
-save_to_json
 
-load_from_json
 
-shortest_path
 
-connected_component
 
-connected_components
-
-plot_graph
