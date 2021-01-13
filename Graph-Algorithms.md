@@ -28,6 +28,6 @@
 | `plot_graph()` | Plots the graph.<br> If the nodes have a position, the nodes will be placed there. otherwise, they will be placed in a random but elegant manner.<br> This method is using `matplotlib.pyplot` which is a state-based interface to matplotlib. it provides a MATLAB-like way of plotting.<br>pyplot is mainly intended for interactive plots and simple cases of programmatic plot generation. |
 
 
+* `graph_transpose()` in `Di_Graph.py` return the directed weighted graph transpose, it used especially for the `kosaraju()` method.
 
-
-
+![](https://i.ibb.co/5Y9Ws9v/graph-test.png) 
