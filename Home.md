@@ -5,9 +5,11 @@
 
 For more information, click on the following buttons:
 
-<a href="https://github.com/d0lev/Weighted-Directed-Graph/wiki/Comparisons" title="Comparisons"><img src="https://i.ibb.co/4VKK4Y2/btn-cmp.png" alt="wiki" width="100px" height="30px"></a>
+|<a href="https://github.com/d0lev/Weighted-Directed-Graph/wiki/Comparisons" title="Comparisons"><img src="https://i.ibb.co/4VKK4Y2/btn-cmp.png" alt="wiki" width="100px" height="30px"></a> |  <a href="https://github.com/d0lev/Weighted-Directed-Graph/wiki/Graph-Algorithms" title="Algorithms"><img src="https://i.ibb.co/RzFRmhp/btn-algo.png" alt="wiki" width="100px" height="30px"></a>|
+| -- | -- | 
 
- <a href="https://github.com/d0lev/Weighted-Directed-Graph/wiki/Graph-Algorithms" title="Algorithms"><img src="https://i.ibb.co/RzFRmhp/btn-algo.png" alt="wiki" width="100px" height="30px"></a>
+
+
 <p>&nbsp;</p>
 <h2><u>Visualization of given graphs</u></h2>
 <a href="https://ibb.co/Cw5QbzX"><img src="https://i.ibb.co/rQGHxmL/image-20210111170240724.png" alt="image-20210111170240724" border="0"></a>
